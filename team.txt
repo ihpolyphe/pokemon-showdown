@@ -1,0 +1,58 @@
+Garchomp @ Yache Berry  
+Ability: Rough Skin  
+Tera Type: Dragon  
+EVs: 4 HP / 252 Atk / 252 Spe  
+- Dragon Claw  
+- Earthquake  
+- Poison Jab  
+- Swords Dance  
+
+Milotic @ Flame Orb  
+Ability: Marvel Scale  
+Tera Type: Water  
+EVs: 252 HP / 252 Def / 4 Spe  
+IVs: 0 Atk  
+- Mirror Coat  
+- Ice Beam  
+- Scald  
+- Recover  
+
+Lucario @ Focus Sash  
+Ability: Inner Focus  
+Tera Type: Fighting  
+EVs: 4 HP / 252 SpA / 252 Spe  
+IVs: 0 Atk  
+- Dragon Pulse  
+- Flash Cannon  
+- Aura Sphere  
+- Nasty Plot  
+
+Gastrodon @ Leftovers  
+Ability: Storm Drain  
+Tera Type: Water  
+EVs: 252 HP / 252 Def / 4 Spe  
+- Earthquake  
+- Bulldoze  
+- Sludge Wave  
+- Scald  
+
+Porygon-Z @ Choice Specs  
+Ability: Download  
+Tera Type: Normal  
+EVs: 4 HP / 252 SpA / 252 Spe  
+IVs: 0 Atk  
+- Ice Beam  
+- Thunderbolt  
+- Shadow Ball  
+- Hyper Beam  
+
+Glaceon @ Choice Scarf  
+Ability: Snow Cloak  
+Tera Type: Ice  
+EVs: 4 HP / 252 SpA / 252 Spe  
+IVs: 0 Atk  
+- Chilling Water  
+- Ice Beam  
+- Shadow Ball  
+- Calm Mind  
+
