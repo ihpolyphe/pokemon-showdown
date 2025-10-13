@@ -89,6 +89,8 @@ export interface PokemonSwitchRequestData {
 	reviving?: boolean;
 	teraType?: string;
 	terastallized?: string;
+	/** Stat boosts (stage changes) for each stat. */
+	boosts?: { [stat: string]: number };
 }
 export interface PokemonMoveRequestData {
 	moves: { move: string, id: ID, target?: string, disabled?: string | boolean, disabledSource?: string }[];

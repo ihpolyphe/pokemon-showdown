@@ -1144,6 +1144,7 @@ export class Pokemon {
 			entry.teraType = this.teraType;
 			entry.terastallized = this.terastallized || '';
 		}
+		entry.boosts = { ...this.boosts };
 		return entry;
 	}
 
